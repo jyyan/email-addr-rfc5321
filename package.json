@@ -1,0 +1,24 @@
+{
+  "name": "email-addr-rfc5321",
+  "version": "1.0.0",
+  "description": "RFC 5321 compliant email validation with custom business rules",
+  "main": "index.js",
+  "type": "module",
+  "exports": {
+    ".": "./index.js"
+  },
+  "scripts": {
+    "test": "node example.js"
+  },
+  "dependencies": {
+    "address-rfc2821": "^2.1.1"
+  },
+  "keywords": [
+    "email",
+    "validation",
+    "rfc5321",
+    "rfc2821",
+    "email-validator"
+  ],
+  "license": "MIT"
+}
